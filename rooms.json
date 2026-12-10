@@ -6,7 +6,7 @@
     "location": "Auditorium N.W.",
     "product": "All",
     "team": "",
-    "purpose": "PI 26Q4 Overall Plenary",
+    "purpose": "PI 27Q1 Overall Plenary",
     "type": "Plenary"
   },
   {
@@ -26,7 +26,7 @@
     "location": "1C",
     "product": "VS PLM",
     "team": "",
-    "purpose": "PI 26Q4 VS Plenary",
+    "purpose": "PI 27Q1 VS Plenary",
     "type": "Plenary"
   },
   {
@@ -36,7 +36,7 @@
     "location": "2A",
     "product": "VS R&D",
     "team": "",
-    "purpose": "PI 26Q4 VS Plenary",
+    "purpose": "PI 27Q1 VS Plenary",
     "type": "Plenary"
   },
   {
@@ -46,7 +46,7 @@
     "location": "1D",
     "product": "VS MON",
     "team": "",
-    "purpose": "PI 26Q4 VS Plenary",
+    "purpose": "PI 27Q1 VS Plenary",
     "type": "Plenary"
   },
   {
@@ -56,7 +56,7 @@
     "location": "5A",
     "product": "VS TLM",
     "team": "",
-    "purpose": "PI 26Q4 VS Plenary",
+    "purpose": "PI 27Q1 VS Plenary",
     "type": "Plenary"
   },
   {
@@ -66,7 +66,7 @@
     "location": "7B",
     "product": "EXP RunWay",
     "team": "",
-    "purpose": "PI 26Q4 VS Plenary",
+    "purpose": "PI 27Q1 VS Plenary",
     "type": "Plenary"
   },
   {
@@ -76,7 +76,7 @@
     "location": "3B",
     "product": "VS MTA",
     "team": "",
-    "purpose": "PI 26Q4 VS Plenary",
+    "purpose": "PI 27Q1 VS Plenary",
     "type": "Plenary"
   },
   {
@@ -86,7 +86,7 @@
     "location": "13A",
     "product": "ePI",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -96,7 +96,7 @@
     "location": "11B",
     "product": "eAF & Product UI & FHIR Adapter",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -106,7 +106,7 @@
     "location": "1F",
     "product": "PMS BEV",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -116,7 +116,7 @@
     "location": "1G",
     "product": "PMS Data Quality",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -126,7 +126,7 @@
     "location": "0A",
     "product": "IRIS RPM - Team Marvels",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -136,7 +136,7 @@
     "location": "0B",
     "product": "IRIS RPM - Team Transformers",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -146,7 +146,7 @@
     "location": "5A",
     "product": "Data Analytics Platform (DAP) BI team (IRIS, CMDS, ESMP reporting)",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -156,7 +156,7 @@
     "location": "15B",
     "product": "UPD",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -166,7 +166,7 @@
     "location": "1C",
     "product": "IRIS Core Team",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -176,7 +176,7 @@
     "location": "1C",
     "product": "IRIS System Team",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -186,7 +186,7 @@
     "location": "1E",
     "product": "IRIS RPM-Team Avengers",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -196,7 +196,7 @@
     "location": "5B",
     "product": "Data Analytics Platform (DAP Analytics)  - Knowledge Mining",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -206,7 +206,7 @@
     "location": "2A",
     "product": "CTIS",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -216,7 +216,7 @@
     "location": "0C",
     "product": "CTIS & ASU BI - Data Wizards",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -226,7 +226,7 @@
     "location": "0D",
     "product": "Derivatives",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -236,7 +236,7 @@
     "location": "1D",
     "product": "EVH, EVV Trans. - Team Evengers",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -246,7 +246,7 @@
     "location": "1D",
     "product": "EVH, EVV Trans. - Team Product Defenders",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -256,7 +256,7 @@
     "location": "1D",
     "product": "EVVBI, EVDAS DWH - Team Data Dynamos",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -266,7 +266,7 @@
     "location": "7A",
     "product": "UPhV Inspection and PD, ENS - Team Flu Fighters",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -276,7 +276,7 @@
     "location": "15A",
     "product": "ESMP - Team Alpha",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -286,7 +286,7 @@
     "location": "13B",
     "product": "Signal & Safety Analytics",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -296,7 +296,7 @@
     "location": "1B",
     "product": "EudraGMDP",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -306,7 +306,7 @@
     "location": "7B",
     "product": "Data Analytics Platform (DNA) - ACE",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts EXP RW",
+    "purpose": "PI 27Q1 Breakouts EXP RW",
     "type": "Breakout"
   },
   {
@@ -316,7 +316,7 @@
     "location": "3B",
     "product": "SAP HR Replacement",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MTA",
+    "purpose": "PI 27Q1 Breakouts VS MTA",
     "type": "Breakout"
   },
   {
@@ -326,7 +326,7 @@
     "location": "3A",
     "product": "Experts",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MTA",
+    "purpose": "PI 27Q1 Breakouts VS MTA",
     "type": "Breakout"
   },
   {
@@ -526,7 +526,7 @@
     "location": "13A",
     "product": "ePI",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -536,7 +536,7 @@
     "location": "11B",
     "product": "eAF, Product UI and FHIR adapter",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -546,7 +546,7 @@
     "location": "1F",
     "product": "PMS BEV",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -556,7 +556,7 @@
     "location": "1G",
     "product": "PMS Data Quality",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -566,7 +566,7 @@
     "location": "0A",
     "product": "IRIS RPM-  Team Marvels",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -576,7 +576,7 @@
     "location": "0B",
     "product": "IRIS RPM - Team Transformers",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -586,7 +586,7 @@
     "location": "5A",
     "product": "Data Analytics Platform - DAP BI IRIS, CMDS, ESMP reporting",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -596,7 +596,7 @@
     "location": "15B",
     "product": "UPD",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -606,7 +606,7 @@
     "location": "1C",
     "product": "IRIS Core Team",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -616,7 +616,7 @@
     "location": "1C",
     "product": "IRIS System Team",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS PLM",
+    "purpose": "PI 27Q1 Breakouts VS PLM",
     "type": "Breakout"
   },
   {
@@ -626,7 +626,7 @@
     "location": "1E",
     "product": "IRIS RPM - Team Avengers",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -636,7 +636,7 @@
     "location": "5B",
     "product": "Data Analytics Platform (DAP Analytics)  - Knowledge Mining",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -646,7 +646,7 @@
     "location": "1A",
     "product": "CTIS",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -656,7 +656,7 @@
     "location": "0C",
     "product": "CTIS & ASU BI - Data Wizards",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -666,7 +666,7 @@
     "location": "0D",
     "product": "Derivatives",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS R&D",
+    "purpose": "PI 27Q1 Breakouts VS R&D",
     "type": "Breakout"
   },
   {
@@ -676,7 +676,7 @@
     "location": "1D",
     "product": "EVH, EVV Trans. - Team Evengers",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -686,7 +686,7 @@
     "location": "1D",
     "product": "EVH, EVV Trans. - Team Product Defenders",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -696,7 +696,7 @@
     "location": "1D",
     "product": "EVVBI, EVDAS DWH - Team Data Dynamos",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -706,7 +706,7 @@
     "location": "7A",
     "product": "UPhV Inspection and PD, ENS - Team Flu Fighters",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -716,7 +716,7 @@
     "location": "15A",
     "product": "ESMP - Team Alpha",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -726,7 +726,7 @@
     "location": "13B",
     "product": "Signal & Safety Analytics",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -736,7 +736,7 @@
     "location": "1B",
     "product": "EudraGMDP",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MON",
+    "purpose": "PI 27Q1 Breakouts VS MON",
     "type": "Breakout"
   },
   {
@@ -746,7 +746,7 @@
     "location": "7B",
     "product": "Data Analytics Platform (DNA) - ACE",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts EXP RW",
+    "purpose": "PI 27Q1 Breakouts EXP RW",
     "type": "Breakout"
   },
   {
@@ -756,7 +756,7 @@
     "location": "3B",
     "product": "SAP HR Replacement",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MTA",
+    "purpose": "PI 27Q1 Breakouts VS MTA",
     "type": "Breakout"
   },
   {
@@ -766,7 +766,7 @@
     "location": "3A",
     "product": "Experts",
     "team": "",
-    "purpose": "PI 26Q4 Breakouts VS MTA",
+    "purpose": "PI 27Q1 Breakouts VS MTA",
     "type": "Breakout"
   },
   {
@@ -916,7 +916,7 @@
     "location": "Auditorium N.W.",
     "product": "ALL",
     "team": "",
-    "purpose": "PI 26Q4 Overall Plenary Closing",
+    "purpose": "PI 27Q1 Overall Plenary Closing",
     "type": "Plenary"
   },
   {
